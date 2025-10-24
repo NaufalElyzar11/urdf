@@ -1,0 +1,1091 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- This URDF was automatically created by SolidWorks to URDF Exporter! Originally created by Stephen Brawner (brawner@gmail.com) 
+     Commit Version: 1.6.0-4-g7f85cfe  Build Version: 1.6.7995.38578
+     For more information, please see http://wiki.ros.org/sw_urdf_exporter -->
+<robot
+  name="123">
+  <link
+    name="base">
+    <inertial>
+      <origin
+        xyz="0.0354507044948688 -0.0807543601697411 0.110161703010907"
+        rpy="0 0 0" />
+      <mass
+        value="0.850801287031262" />
+      <inertia
+        ixx="0.00149848068798513"
+        ixy="-6.69555286194942E-07"
+        ixz="-6.93283286994078E-06"
+        iyy="0.00142652801635472"
+        iyz="-3.51927151735583E-07"
+        izz="0.00275592503084903" />
+    </inertial>
+    <visual>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://123/meshes/base.STL" />
+      </geometry>
+      <material
+        name="">
+        <color
+          rgba="1 0 0 1" />
+      </material>
+    </visual>
+    <collision>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://123/meshes/base.STL" />
+      </geometry>
+    </collision>
+  </link>
+  <link
+    name="coxa 1">
+    <inertial>
+      <origin
+        xyz="-0.0157640464678087 0.00052982399024263 -0.0240023383025382"
+        rpy="0 0 0" />
+      <mass
+        value="0.0622479733895371" />
+      <inertia
+        ixx="1.04902299808965E-05"
+        ixy="1.09538972796292E-07"
+        ixz="-7.45522070988698E-11"
+        iyy="1.29350731286788E-05"
+        iyz="-2.76322629863863E-10"
+        izz="1.8166989103627E-05" />
+    </inertial>
+    <visual>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://123/meshes/coxa 1.STL" />
+      </geometry>
+      <material
+        name="">
+        <color
+          rgba="0 0 0 1" />
+      </material>
+    </visual>
+    <collision>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://123/meshes/coxa 1.STL" />
+      </geometry>
+    </collision>
+  </link>
+  <joint
+    name="coxa 1"
+    type="revolute">
+    <origin
+      xyz="0.035873 0.0021077 0.027501"
+      rpy="3.1416 0 -1.5509" />
+    <parent
+      link="base" />
+    <child
+      link="coxa 1" />
+    <axis
+      xyz="0 0 -1" />
+    <limit
+      lower="-65"
+      upper="65"
+      effort="1.5"
+      velocity="5" />
+  </joint>
+  <link
+    name="femur 1">
+    <inertial>
+      <origin
+        xyz="-0.0125000000000009 -0.000499999999999994 0.0509999999999999"
+        rpy="0 0 0" />
+      <mass
+        value="0.0107960174616949" />
+      <inertia
+        ixx="3.21426749691426E-06"
+        ixy="3.90827064572274E-23"
+        ixz="-1.18252320198694E-20"
+        iyy="3.74682328447178E-06"
+        iyz="7.84994401312823E-22"
+        izz="5.61345167455371E-07" />
+    </inertial>
+    <visual>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://123/meshes/femur 1.STL" />
+      </geometry>
+      <material
+        name="">
+        <color
+          rgba="0.745098039215686 0.737254901960784 0.729411764705882 1" />
+      </material>
+    </visual>
+    <collision>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://123/meshes/femur 1.STL" />
+      </geometry>
+    </collision>
+  </link>
+  <joint
+    name="femur1"
+    type="revolute">
+    <origin
+      xyz="0 0 -0.0114999999999996"
+      rpy="3.14159265358979 -1.5707963267949 0" />
+    <parent
+      link="coxa 1" />
+    <child
+      link="femur 1" />
+    <axis
+      xyz="0 1 0" />
+    <limit
+      lower="-150"
+      upper="150"
+      effort="1.5"
+      velocity="5" />
+  </joint>
+  <link
+    name="tibia1">
+    <inertial>
+      <origin
+        xyz="2.83381295565488E-06 -0.0171705068715472 0.000142100471985936"
+        rpy="0 0 0" />
+      <mass
+        value="0.0513634064987432" />
+      <inertia
+        ixx="1.40612449687478E-05"
+        ixy="-7.45429409657295E-11"
+        ixz="2.76861454702104E-10"
+        iyy="8.7841000775071E-06"
+        iyz="-1.09539034608476E-07"
+        izz="1.09666059667144E-05" />
+    </inertial>
+    <visual>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://123/meshes/tibia1.STL" />
+      </geometry>
+      <material
+        name="">
+        <color
+          rgba="0.792156862745098 0.819607843137255 0.933333333333333 1" />
+      </material>
+    </visual>
+    <collision>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://123/meshes/tibia1.STL" />
+      </geometry>
+    </collision>
+  </link>
+  <joint
+    name="tibia1"
+    type="revolute">
+    <origin
+      xyz="-0.0125000000000007 0 0.071"
+      rpy="1.5707963267949 1.5707963267949 0" />
+    <parent
+      link="femur 1" />
+    <child
+      link="tibia1" />
+    <axis
+      xyz="0 0 -1" />
+    <limit
+      lower="-150"
+      upper="150"
+      effort="1.5"
+      velocity="5" />
+  </joint>
+  <link
+    name="coxa2">
+    <inertial>
+      <origin
+        xyz="-0.0159747907295265 0.000529824048010913 0.0235990789410303"
+        rpy="0 0 0" />
+      <mass
+        value="0.0622479724724061" />
+      <inertia
+        ixx="1.04902298143426E-05"
+        ixy="1.09538003485823E-07"
+        ixz="-7.46182275361886E-11"
+        iyy="1.29350740060733E-05"
+        iyz="-2.76279932703648E-10"
+        izz="1.81669895131771E-05" />
+    </inertial>
+    <visual>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://123/meshes/coxa2.STL" />
+      </geometry>
+      <material
+        name="">
+        <color
+          rgba="0 0 0 1" />
+      </material>
+    </visual>
+    <collision>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://123/meshes/coxa2.STL" />
+      </geometry>
+    </collision>
+  </link>
+  <joint
+    name="coxa2"
+    type="revolute">
+    <origin
+      xyz="-0.036162 -0.039688 0.0279"
+      rpy="0 0 -0.48307" />
+    <parent
+      link="base" />
+    <child
+      link="coxa2" />
+    <axis
+      xyz="0 0 1" />
+    <limit
+      lower="-65"
+      upper="65"
+      effort="1.5"
+      velocity="5" />
+  </joint>
+  <link
+    name="femur2">
+    <inertial>
+      <origin
+        xyz="-0.0142539284292537 0.000499999999999071 0.0507064244001845"
+        rpy="0 0 0" />
+      <mass
+        value="0.0107960174616949" />
+      <inertia
+        ixx="3.21426749691426E-06"
+        ixy="1.3400325923359E-22"
+        ixz="9.78968254956508E-22"
+        iyy="3.74682328447177E-06"
+        iyz="-3.97046694025453E-22"
+        izz="5.61345167455371E-07" />
+    </inertial>
+    <visual>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://123/meshes/femur2.STL" />
+      </geometry>
+      <material
+        name="">
+        <color
+          rgba="0.745098039215686 0.737254901960784 0.729411764705882 1" />
+      </material>
+    </visual>
+    <collision>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://123/meshes/femur2.STL" />
+      </geometry>
+    </collision>
+  </link>
+  <joint
+    name="femur2"
+    type="revolute">
+    <origin
+      xyz="-0.00021074561324603 0 0.00999777906769787"
+      rpy="3.14159265358965 1.54972020515922 0" />
+    <parent
+      link="coxa2" />
+    <child
+      link="femur2" />
+    <axis
+      xyz="0 1 0" />
+    <limit
+      lower="-150"
+      upper="150"
+      effort="1.5"
+      velocity="5" />
+  </joint>
+  <link
+    name="tibia2">
+    <inertial>
+      <origin
+        xyz="0.0160028336804661 -0.0286705064274554 0.0166421001132681"
+        rpy="0 0 0" />
+      <mass
+        value="0.051363403863642" />
+      <inertia
+        ixx="1.40612440732381E-05"
+        ixy="-7.46208199249386E-11"
+        ixz="2.76909547510884E-10"
+        iyy="8.784099741391E-06"
+        iyz="-1.09539384289684E-07"
+        izz="1.09666050614297E-05" />
+    </inertial>
+    <visual>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://123/meshes/tibia2.STL" />
+      </geometry>
+      <material
+        name="">
+        <color
+          rgba="0.792156862745098 0.819607843137255 0.933333333333333 1" />
+      </material>
+    </visual>
+    <collision>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://123/meshes/tibia2.STL" />
+      </geometry>
+    </collision>
+  </link>
+  <joint
+    name="tibia2"
+    type="revolute">
+    <origin
+      xyz="-0.026368738043155 -0.0150000000000009 0.0862460958258911"
+      rpy="-1.57079632679491 1.53181483263471 0" />
+    <parent
+      link="femur2" />
+    <child
+      link="tibia2" />
+    <axis
+      xyz="0 0 -1" />
+    <limit
+      lower="-150"
+      upper="150"
+      effort="1.5"
+      velocity="5" />
+  </joint>
+  <link
+    name="coxa3">
+    <inertial>
+      <origin
+        xyz="-0.0157640451224584 -0.000529824042750135 0.0240023384303794"
+        rpy="0 0 0" />
+      <mass
+        value="0.0622479723953639" />
+      <inertia
+        ixx="1.0490229804614E-05"
+        ixy="-1.09538010198551E-07"
+        ixz="7.46179481745399E-11"
+        iyy="1.29350739870472E-05"
+        iyz="-2.76279131028678E-10"
+        izz="1.81669894920121E-05" />
+    </inertial>
+    <visual>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://123/meshes/coxa3.STL" />
+      </geometry>
+      <material
+        name="">
+        <color
+          rgba="0 0 0 1" />
+      </material>
+    </visual>
+    <collision>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://123/meshes/coxa3.STL" />
+      </geometry>
+    </collision>
+  </link>
+  <joint
+    name="coxa3"
+    type="revolute">
+    <origin
+      xyz="-0.036349 -0.12298 0.027501"
+      rpy="0 0 0.48757" />
+    <parent
+      link="base" />
+    <child
+      link="coxa3" />
+    <axis
+      xyz="0 0 1" />
+    <limit
+      lower="-65"
+      upper="65"
+      effort="1.5"
+      velocity="5" />
+  </joint>
+  <link
+    name="femur3">
+    <inertial>
+      <origin
+        xyz="0.0125000000000106 0.00050000000000161 0.0509999999999995"
+        rpy="0 0 0" />
+      <mass
+        value="0.0107960174616949" />
+      <inertia
+        ixx="3.21426749691426E-06"
+        ixy="2.73666409210495E-21"
+        ixz="7.64871358425136E-21"
+        iyy="3.74682328447177E-06"
+        iyz="9.92616735063633E-22"
+        izz="5.61345167455372E-07" />
+    </inertial>
+    <visual>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://123/meshes/femur3.STL" />
+      </geometry>
+      <material
+        name="">
+        <color
+          rgba="0.745098039215686 0.737254901960784 0.729411764705882 1" />
+      </material>
+    </visual>
+    <collision>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://123/meshes/femur3.STL" />
+      </geometry>
+    </collision>
+  </link>
+  <joint
+    name="femur3"
+    type="revolute">
+    <origin
+      xyz="0 0 0.0114999999999932"
+      rpy="3.14159263868863 -1.5707963267949 0" />
+    <parent
+      link="coxa3" />
+    <child
+      link="femur3" />
+    <axis
+      xyz="0 -1 0" />
+    <limit
+      lower="-150"
+      upper="150"
+      effort="1.5"
+      velocity="5" />
+  </joint>
+  <link
+    name="tibia3">
+    <inertial>
+      <origin
+        xyz="0.0160028340059175 -0.02867050644955 0.0166421001426858"
+        rpy="0 0 0" />
+      <mass
+        value="0.0513634037823413" />
+      <inertia
+        ixx="1.40612440567026E-05"
+        ixy="-7.44085747799968E-11"
+        ixz="2.76768118171501E-10"
+        iyy="8.78409971320007E-06"
+        iyz="-1.09539422607515E-07"
+        izz="1.09666050069921E-05" />
+    </inertial>
+    <visual>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://123/meshes/tibia3.STL" />
+      </geometry>
+      <material
+        name="">
+        <color
+          rgba="0.792156862745098 0.819607843137255 0.933333333333333 1" />
+      </material>
+    </visual>
+    <collision>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://123/meshes/tibia3.STL" />
+      </geometry>
+    </collision>
+  </link>
+  <joint
+    name="tibia3"
+    type="revolute">
+    <origin
+      xyz="0.0240000000000002 0.0160000000000016 0.087000000000003"
+      rpy="1.5707963267949 1.5707963267949 0" />
+    <parent
+      link="femur3" />
+    <child
+      link="tibia3" />
+    <axis
+      xyz="0 0 1" />
+    <limit
+      lower="-150"
+      upper="150"
+      effort="1.5"
+      velocity="5" />
+  </joint>
+  <link
+    name="coxa4">
+    <inertial>
+      <origin
+        xyz="-0.0157640464675884 -0.000529823992517137 0.0240023383002476"
+        rpy="0 0 0" />
+      <mass
+        value="0.0622479734154307" />
+      <inertia
+        ixx="1.04902299837184E-05"
+        ixy="-1.09538972537338E-07"
+        ixz="7.45524284672126E-11"
+        iyy="1.29350731321738E-05"
+        iyz="-2.76322975753582E-10"
+        izz="1.81669891090295E-05" />
+    </inertial>
+    <visual>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://123/meshes/coxa4.STL" />
+      </geometry>
+      <material
+        name="">
+        <color
+          rgba="0 0 0 1" />
+      </material>
+    </visual>
+    <collision>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://123/meshes/coxa4.STL" />
+      </geometry>
+    </collision>
+  </link>
+  <joint
+    name="coxa4"
+    type="revolute">
+    <origin
+      xyz="0.035873 -0.16468 0.027501"
+      rpy="0 0 1.588" />
+    <parent
+      link="base" />
+    <child
+      link="coxa4" />
+    <axis
+      xyz="0 0 1" />
+    <limit
+      lower="-65"
+      upper="65"
+      effort="1.5"
+      velocity="5" />
+  </joint>
+  <link
+    name="femur4">
+    <inertial>
+      <origin
+        xyz="-0.0125000000000001 0.000249999999999986 0.0510000000000001"
+        rpy="0 0 0" />
+      <mass
+        value="0.0107960174616949" />
+      <inertia
+        ixx="3.21426749691426E-06"
+        ixy="-2.40694110313827E-22"
+        ixz="-1.87332108122388E-20"
+        iyy="3.74682328447177E-06"
+        iyz="2.47492439275866E-21"
+        izz="5.6134516745537E-07" />
+    </inertial>
+    <visual>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://123/meshes/femur4.STL" />
+      </geometry>
+      <material
+        name="">
+        <color
+          rgba="0.745098039215686 0.737254901960784 0.729411764705882 1" />
+      </material>
+    </visual>
+    <collision>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://123/meshes/femur4.STL" />
+      </geometry>
+    </collision>
+  </link>
+  <joint
+    name="femur4"
+    type="revolute">
+    <origin
+      xyz="0 0 0.0114999999999998"
+      rpy="3.14159265358979 1.5707963267949 0" />
+    <parent
+      link="coxa4" />
+    <child
+      link="femur4" />
+    <axis
+      xyz="0 -1 0" />
+    <limit
+      lower="-150"
+      upper="150"
+      effort="15"
+      velocity="5" />
+  </joint>
+  <link
+    name="tibia4">
+    <inertial>
+      <origin
+        xyz="2.83382262292187E-06 -0.0171705068782588 0.000642100481133417"
+        rpy="0 0 0" />
+      <mass
+        value="0.0513634065604661" />
+      <inertia
+        ixx="1.40612449823832E-05"
+        ixy="-7.45361601497667E-11"
+        ixz="2.76857587543458E-10"
+        iyy="8.78410008491397E-06"
+        iyz="-1.0953902940591E-07"
+        izz="1.09666059798192E-05" />
+    </inertial>
+    <visual>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://123/meshes/tibia4.STL" />
+      </geometry>
+      <material
+        name="">
+        <color
+          rgba="0.792156862745098 0.819607843137255 0.933333333333333 1" />
+      </material>
+    </visual>
+    <collision>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://123/meshes/tibia4.STL" />
+      </geometry>
+    </collision>
+  </link>
+  <joint
+    name="tibia4"
+    type="continuous">
+    <origin
+      xyz="-0.0125 0 0.0710000000000001"
+      rpy="-1.57079632679563 1.56414759443436 0" />
+    <parent
+      link="femur4" />
+    <child
+      link="tibia4" />
+    <axis
+      xyz="0 0 -1" />
+    <limit
+      lower="-150"
+      upper="150"
+      effort="1.5"
+      velocity="5" />
+  </joint>
+  <link
+    name="coxa5">
+    <inertial>
+      <origin
+        xyz="-0.015764045155247 0.000529824015621121 0.0239976615724235"
+        rpy="0 0 0" />
+      <mass
+        value="0.0622479719998461" />
+      <inertia
+        ixx="1.04902297545431E-05"
+        ixy="1.09538045556484E-07"
+        ixz="-7.46164969885835E-11"
+        iyy="1.29350738879385E-05"
+        iyz="-2.76275068440928E-10"
+        izz="1.8166989382392E-05" />
+    </inertial>
+    <visual>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://123/meshes/coxa5.STL" />
+      </geometry>
+      <material
+        name="">
+        <color
+          rgba="0 0 0 1" />
+      </material>
+    </visual>
+    <collision>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://123/meshes/coxa5.STL" />
+      </geometry>
+    </collision>
+  </link>
+  <joint
+    name="coxa5"
+    type="revolute">
+    <origin
+      xyz="0.1081 -0.12298 0.027501"
+      rpy="0 0 2.631" />
+    <parent
+      link="base" />
+    <child
+      link="coxa5" />
+    <axis
+      xyz="0 0 1" />
+    <limit
+      lower="-65"
+      upper="65"
+      effort="1.5"
+      velocity="5" />
+  </joint>
+  <link
+    name="femur5">
+    <inertial>
+      <origin
+        xyz="0.0124999999999994 -0.000499999999999369 0.0510000000000004"
+        rpy="0 0 0" />
+      <mass
+        value="0.0107960174616949" />
+      <inertia
+        ixx="3.21426749691425E-06"
+        ixy="-4.33306633977668E-21"
+        ixz="1.28962784376022E-20"
+        iyy="3.74682328447177E-06"
+        iyz="-1.27054942088145E-21"
+        izz="5.61345167455371E-07" />
+    </inertial>
+    <visual>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://123/meshes/femur5.STL" />
+      </geometry>
+      <material
+        name="">
+        <color
+          rgba="0.745098039215686 0.737254901960784 0.729411764705882 1" />
+      </material>
+    </visual>
+    <collision>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://123/meshes/femur5.STL" />
+      </geometry>
+    </collision>
+  </link>
+  <joint
+    name="femur5"
+    type="revolute">
+    <origin
+      xyz="0 0 0.0115"
+      rpy="3.14159265358979 -1.5707963267949 0" />
+    <parent
+      link="coxa5" />
+    <child
+      link="femur5" />
+    <axis
+      xyz="0 -1 0" />
+    <limit
+      lower="-150"
+      upper="150"
+      effort="1.5"
+      velocity="5" />
+  </joint>
+  <link
+    name="tibia5">
+    <inertial>
+      <origin
+        xyz="2.83374753845544E-06 -0.0171705063506017 0.00064210007023778"
+        rpy="0 0 0" />
+      <mass
+        value="0.051363403471059" />
+      <inertia
+        ixx="1.40612439091924E-05"
+        ixy="-7.45731170894789E-11"
+        ixz="2.76879855686985E-10"
+        iyy="8.7840996875911E-06"
+        iyz="-1.09539454072835E-07"
+        izz="1.09666048870482E-05" />
+    </inertial>
+    <visual>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://123/meshes/tibia5.STL" />
+      </geometry>
+      <material
+        name="">
+        <color
+          rgba="0.792156862745098 0.819607843137255 0.933333333333333 1" />
+      </material>
+    </visual>
+    <collision>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://123/meshes/tibia5.STL" />
+      </geometry>
+    </collision>
+  </link>
+  <joint
+    name="tibia5"
+    type="revolute">
+    <origin
+      xyz="0.0125000000000003 0 0.0710000000000001"
+      rpy="1.5707963267949 -1.51843644923506 -3.14159265358979" />
+    <parent
+      link="femur5" />
+    <child
+      link="tibia5" />
+    <axis
+      xyz="0 0 1" />
+    <limit
+      lower="-150"
+      upper="150"
+      effort="1.5"
+      velocity="5" />
+  </joint>
+  <link
+    name="coxa6">
+    <inertial>
+      <origin
+        xyz="-0.0157640462045047 -0.000529823904312346 0.0240023383603014"
+        rpy="0 0 0" />
+      <mass
+        value="0.0622479683983117" />
+      <inertia
+        ixx="1.04902294373624E-05"
+        ixy="-1.09538915546951E-07"
+        ixz="7.45662312267597E-11"
+        iyy="1.29350729297179E-05"
+        iyz="-2.76238711334206E-10"
+        izz="1.81669884959271E-05" />
+    </inertial>
+    <visual>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://123/meshes/coxa6.STL" />
+      </geometry>
+      <material
+        name="">
+        <color
+          rgba="0 0 0 1" />
+      </material>
+    </visual>
+    <collision>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://123/meshes/coxa6.STL" />
+      </geometry>
+    </collision>
+  </link>
+  <joint
+    name="coxa6"
+    type="revolute">
+    <origin
+      xyz="0.108095161950721 -0.0395897022261298 0.0275012048407948"
+      rpy="0 0 -2.39636808532069" />
+    <parent
+      link="base" />
+    <child
+      link="coxa6" />
+    <axis
+      xyz="0 0 1" />
+    <limit
+      lower="-65"
+      upper="65"
+      effort="1.5"
+      velocity="5" />
+  </joint>
+  <link
+    name="femur6">
+    <inertial>
+      <origin
+        xyz="0.0125000000000009 0.000250000000000083 0.0509999999999999"
+        rpy="0 0 0" />
+      <mass
+        value="0.0107960174616949" />
+      <inertia
+        ixx="3.21426749691425E-06"
+        ixy="-2.82856003422113E-21"
+        ixz="-1.51831416031198E-20"
+        iyy="3.74682328447177E-06"
+        iyz="-2.59403840096629E-21"
+        izz="5.6134516745537E-07" />
+    </inertial>
+    <visual>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://123/meshes/femur6.STL" />
+      </geometry>
+      <material
+        name="">
+        <color
+          rgba="0.745098039215686 0.737254901960784 0.729411764705882 1" />
+      </material>
+    </visual>
+    <collision>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://123/meshes/femur6.STL" />
+      </geometry>
+    </collision>
+  </link>
+  <joint
+    name="femur6"
+    type="revolute">
+    <origin
+      xyz="0 0 0.0114999999999997"
+      rpy="3.14159265358979 -1.5707963267949 0" />
+    <parent
+      link="coxa6" />
+    <child
+      link="femur6" />
+    <axis
+      xyz="0 -1 0" />
+    <limit
+      lower="-150"
+      upper="150"
+      effort="1.5"
+      velocity="5" />
+  </joint>
+  <link
+    name="tibia6">
+    <inertial>
+      <origin
+        xyz="2.8338895722152E-06 -0.0171705056217193 0.00114209949980963"
+        rpy="0 0 0" />
+      <mass
+        value="0.0513633987106642" />
+      <inertia
+        ixx="1.4061242375502E-05"
+        ixy="-7.44702720798491E-11"
+        ixz="2.7680115980996E-10"
+        iyy="8.78409908005649E-06"
+        iyz="-1.09540083266712E-07"
+        izz="1.09666032777114E-05" />
+    </inertial>
+    <visual>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://123/meshes/tibia6.STL" />
+      </geometry>
+      <material
+        name="">
+        <color
+          rgba="0.792156862745098 0.819607843137255 0.933333333333333 1" />
+      </material>
+    </visual>
+    <collision>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://123/meshes/tibia6.STL" />
+      </geometry>
+    </collision>
+  </link>
+  <joint
+    name="tibia6"
+    type="revolute">
+    <origin
+      xyz="0.012500000000001 0 0.071"
+      rpy="1.5707963267949 -1.5707963267949 0" />
+    <parent
+      link="femur6" />
+    <child
+      link="tibia6" />
+    <axis
+      xyz="0 0 1" />
+    <limit
+      lower="-150"
+      upper="150"
+      effort="1.5"
+      velocity="5" />
+  </joint>
+</robot>
